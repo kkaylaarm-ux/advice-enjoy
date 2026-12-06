@@ -1,6 +1,0 @@
-{
-  "rewrites": [
-    { "source": "/", "destination": "https://sanaraasloveofficial.my.canva.site/advice-enjoy-2026" },
-    { "source": "/(.*)", "destination": "https://sanaraasloveofficial.my.canva.site/$1" }
-  ]
-}
